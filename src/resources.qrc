@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="Choice.qml">Choice.qml</file>
+        <file alias="MouseDrawing.qml">MouseDrawing.qml</file>
+        <file alias="ButtonsPage.qml">ButtonsPage.qml</file>
+        <file alias="LightPage.qml">LightPage.qml</file>
+        <file alias="SensorPage.qml">SensorPage.qml</file>
+        <file alias="BindDialog.qml">BindDialog.qml</file>
+        <file alias="StageColorDialog.qml">StageColorDialog.qml</file>
+        <file alias="my-mouse-control.svg">../share/my-mouse-control.svg</file>
+        <file alias="70-my-mouse-control.rules">../share/70-my-mouse-control.rules</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+        <file alias="i18n/de.json">i18n/de.json</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=My Mouse Control
+Name[de]=Maussteuerung
+Comment=Profiles, buttons, light and DPI of a 2E MG330 mouse
+Comment[de]=Profile, Tasten, Licht und DPI einer 2E-MG330-Maus
+Exec=my-mouse-control
+Icon=my-mouse-control
+Terminal=false
+Categories=Settings;HardwareSettings;
+StartupWMClass=my-mouse-control
